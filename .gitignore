@@ -1,0 +1,8 @@
+# Données : non versionnées, le README explique comment les retrouver
+data/
+logs/
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pbix.bak
